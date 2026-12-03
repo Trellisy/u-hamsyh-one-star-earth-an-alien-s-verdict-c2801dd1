@@ -48,3 +48,5 @@ for (const [name, ok] of [
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", REVIEW, "utf8");
+
+// u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1: second in-session edit; entry unchanged, output identical.
